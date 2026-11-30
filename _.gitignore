@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+build/
+dist/
+*.spec
+installer_output/
+
+vpn_clicks.json
+incy_clicks_v3.json
+
+.vscode/
+.idea/
