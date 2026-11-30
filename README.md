@@ -51,7 +51,7 @@
 
 ### Вариант 1. Готовый установщик (без Python)
 
-1. Скачайте `RegionHelper_Setup.exe` из раздела [Releases](https://github.com/Theodore305/RobloxRegionHelper/releases) этого репозитория.
+1. Скачайте `RobloxRegionHelper_Setup.exe` из раздела [Releases](https://github.com/Theodore305/RobloxRegionHelper/releases) этого репозитория.
 2. Запустите установщик и следуйте шагам мастера. Ярлыки появятся в меню «Пуск» и, по желанию, на рабочем столе.
 3. Запускайте программу через ярлык, она сама запросит права администратора.
 
@@ -123,7 +123,7 @@ python vpn_roblox_gui.py
 | Как запущено | Файл настроек |
 |---|---|
 | Из исходников | `vpn_clicks.json` рядом со скриптом |
-| Из `RegionHelper.exe` | `%APPDATA%\RegionHelper\vpn_clicks.json` |
+| Из `RobloxRegionHelper.exe` | `%APPDATA%\RobloxRegionHelper\vpn_clicks.json` |
 
 В файле лежат выбранные приложения, координаты кликов и последние введённые значения.
 Он зависит от вашего экрана, поэтому не добавляйте его в репозиторий (он уже в `.gitignore`).
