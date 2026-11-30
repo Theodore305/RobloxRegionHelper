@@ -2,7 +2,7 @@
   <img src="icon.png" width="128" alt="Region Helper">
 </p>
 
-<h1 align="center">Region Helper</h1>
+<h1 align="center">Roblox Region Helper</h1>
 
 <p align="center">
   Windows-программа с графическим интерфейсом: включает VPN нужным сервером, запускает Roblox,
